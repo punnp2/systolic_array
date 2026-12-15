@@ -1,0 +1,8 @@
+# Icarus Verilog simulation outputs
+*.vvp
+*.vcd
+/MAC_unit/accumulator
+/MAC_unit/adder
+/MAC_unit/mac_sim
+/MAC_unit/multiplier_sum
+/MAC_unit/sim
